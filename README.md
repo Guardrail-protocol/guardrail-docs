@@ -20,10 +20,10 @@ This repository is the home for Guardrail's design, guides and contributor resou
 | If you want to... | Read |
 |-------------------|------|
 | Understand Guardrail, its controls and invariants | [Overview](./OVERVIEW.md) |
-| See the contract interface, errors and deploy steps | [Contract README](https://github.com/Devcyprian/guardrail-contract#readme) |
-| Run the dashboard | [Frontend README](https://github.com/Devcyprian/guardrail-frontend#readme) |
+| See the contract interface, errors and deploy steps | [Contract README](https://github.com/Guardrail-protocol/guardrail-contract#readme) |
+| Run the dashboard | [Frontend README](https://github.com/Guardrail-protocol/guardrail-frontend#readme) |
 | Contribute code or docs | [Contributing](./CONTRIBUTING.md) |
-| Pick something to work on | [Suggested issues](./ISSUES.md) and [open issues](https://github.com/Devcyprian/guardrail-docs/issues) |
+| Pick something to work on | [Suggested issues](./ISSUES.md) and [open issues](https://github.com/Guardrail-protocol/guardrail-docs/issues) |
 
 ## The model in one picture
 
@@ -57,10 +57,10 @@ Each one is an open issue. Docs PRs are a great first contribution.
 
 | Repo | What |
 |------|------|
-| [guardrail-contract](https://github.com/Devcyprian/guardrail-contract) | Soroban vault |
-| [guardrail-frontend](https://github.com/Devcyprian/guardrail-frontend) | Next.js dashboard |
-| [guardrail-docs](https://github.com/Devcyprian/guardrail-docs) | Docs (you are here) |
-| [bitscan](https://github.com/Devcyprian/bitscan) | Soroban security linter |
+| [guardrail-contract](https://github.com/Guardrail-protocol/guardrail-contract) | Soroban vault |
+| [guardrail-frontend](https://github.com/Guardrail-protocol/guardrail-frontend) | Next.js dashboard |
+| [guardrail-docs](https://github.com/Guardrail-protocol/guardrail-docs) | Docs (you are here) |
+| [bitscan](https://github.com/Bitscan-dev/bitscan) | Soroban security linter |
 
 ## License
 
